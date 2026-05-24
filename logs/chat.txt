@@ -1,0 +1,84 @@
+
+Time: 2026-05-22 19:25:46
+User: हाय हेलो
+Bot: Sorry ji, nenu clear ga ardham chesukoledu. Mee question malli cheppandi.
+
+Time: 2026-05-22 19:37:25
+User: हेलो ही
+Bot: Sorry ji, nenu clear ga ardham chesukoledu. Mee question malli cheppandi.
+
+Time: 2026-05-23 11:27:12
+User: नमस्ते ना पेरू राजू
+Bot: Sorry ji, nenu clear ga ardham chesukoledu. Mee question malli cheppandi.
+
+Time: 2026-05-23 11:27:34
+User: नमस्ते ना पेरू अजय
+Bot: Sorry ji, nenu clear ga ardham chesukoledu. Mee question malli cheppandi.
+
+Time: 2026-05-23 11:40:28
+User: ना पेरू अजय
+Bot: Sorry ji, nenu clear ga ardham chesukoledu. Mee question malli cheppandi.
+
+Time: 2026-05-23 11:40:38
+User: हेलो ना पेरु
+Bot: Namaste ji, meeku ela help cheyali?
+
+Time: 2026-05-23 11:43:28
+User: सॉफ्टवेयर डेमो कवाली
+Bot: Sure, meeku demo schedule chestanu.
+
+Time: 2026-05-23 14:31:25
+User: हेलो हाय
+Bot: Namaste ji, meeku ela help cheyali?
+
+Time: 2026-05-23 14:32:29
+User: अभी मिलेगा
+Bot: Sorry ji, nenu clear ga ardham chesukoledu. Mee question malli cheppandi.
+
+Time: 2026-05-23 21:40:09
+User: हेलो ही आई एम अजय
+Bot: Namaste ji, meeku ela help cheyali?
+
+Time: 2026-05-23 21:40:25
+User: नाखून टेक्निकल क्वेश्चंस
+Bot: Sorry ji, nenu clear ga ardham chesukoledu. Demo, price, services, contact lo emi kavalo cheppandi.
+
+Time: 2026-05-23 21:40:40
+User: नको डेमो कवाली
+Bot: Sure, meeku software demo schedule chestanu.
+
+Time: 2026-05-23 21:40:55
+User: ओके मरीना शिन-चैन
+Bot: Sorry ji, nenu clear ga ardham chesukoledu. Demo, price, services, contact lo emi kavalo cheppandi.
+
+Time: 2026-05-23 21:41:13
+User: नागपुर प्राइस चेप्पंदी
+Bot: Pricing project requirement batti depend avtundi. Mee details share chesthe maa team price cheptundi.
+
+Time: 2026-05-23 21:41:34
+User: सर्विसेज स्कोडा चेप्पंदी
+Bot: Maa services: website development, app development, software demo, and chatbot solutions.
+
+Time: 2026-05-23 21:42:02
+User: ओके ना कोई आप डेवलपमेंट गुरिंची चेप्पंदी
+Bot: Sorry ji, nenu clear ga ardham chesukoledu. Demo, price, services, contact lo emi kavalo cheppandi.
+
+Time: 2026-05-23 21:42:15
+User: नागपुर सर्विस कांटेक्ट लो कावली
+Bot: Maa services: website development, app development, software demo, and chatbot solutions.
+
+Time: 2026-05-23 21:42:35
+User: अलगे कांटेक्ट गुरिंची कोड कवाली
+Bot: Sorry ji, nenu clear ga ardham chesukoledu. Demo, price, services, contact lo emi kavalo cheppandi.
+
+Time: 2026-05-23 21:42:54
+User: नागपुर कॉन्टैक्ट
+Bot: Sorry ji, nenu clear ga ardham chesukoledu. Demo, price, services, contact lo emi kavalo cheppandi.
+
+Time: 2026-05-23 21:44:14
+User: ऑफिस लोकेशन इक्कड़ा
+Bot: Maa team online support provide chestundi. Office details kosam maa team contact chestundi.
+
+Time: 2026-05-23 21:44:31
+User: टाइमिंग समेत
+Bot: Maa support timings Monday to Saturday, 10 AM to 6 PM.
